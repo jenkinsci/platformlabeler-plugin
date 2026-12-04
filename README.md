@@ -10,62 +10,63 @@ Labels commonly include operating system name, version, architecture, and Window
 
 ## Intel / AMD x64 (amd64)
 
-| Platform                    | OS Name            | Version        | Architecture |
-| --------------------------- | ------------------ | -------------- | ------------ |
-| Alma Linux 8                | `AlmaLinux`        | `8.10`         | `amd64`      | // EOL: 31 Mar 2029
-| Alma Linux 9                | `AlmaLinux`        | `9.9`          | `amd64`      | // EOL: 31 May 2032
-| Alma Linux 10               | `AlmaLinux`        | `10.3`         | `amd64`      | // EOL: 31 May 2035
-| Alpine 3.22                 | `Alpine`           | `3.22.8`       | `amd64`      | // EOL: 01 May 2027
-| Alpine 3.23                 | `Alpine`           | `3.23.8`       | `amd64`      | // EOL: 01 Nov 2027
-| Alpine 3.24                 | `Alpine`           | `3.24.4`       | `amd64`      | // EOL: 01 May 2028
-| Alpine 3.25                 | `Alpine`           | `3.25.0`       | `amd64`      | // EOL: 01 Nov 2029
-| Amazon Linux 2023           | `Amazon`           | `2023`         | `amd64`      | // EOL: 15 Mar 2028
-| Azure Linux 3.0             | `AzureLinux`       | `3.0`          | `amd64`      | // EOL: 31 May 2027
-| Azure Linux 4.0             | `AzureLinux`       | `4.0`          | `amd64`      | // EOL: 18 Nov 2030
-| Debian 12                   | `Debian`           | `12`           | `amd64`      | // EOL: 30 Jun 2028
-| Debian 13                   | `Debian`           | `13`           | `amd64`      | // EOL: 30 Jun 2030
-| Debian testing              | `Debian`           | `testing`      | `amd64`      |
-| Debian unstable             | `Debian`           | `unstable`     | `amd64`      |
-| Fedora 44                   | `Fedora`           | `44`           | `amd64`      | // EOL: 13 May 2027
-| Fedora 45                   | `Fedora`           | `45`           | `amd64`      | // EOL:  8 Dec 2027
-| FreeBSD 15                  | `freebsd`          | `15.1-RELEASE` | `amd64`      | // EOL: 31 Mar 2027
-| openSUSE Leap               | `openSUSE`         | `16.1`         | `amd64`      | // EOL: 31 Oct 2027
-| Oracle Linux 8              | `OracleServer`     | `8.10`         | `amd64`      | // EOL: 31 May 2029
-| Oracle Linux 9              | `OracleServer`     | `9.9`          | `amd64`      | // EOL: 31 May 2032
-| Oracle Linux 10             | `OracleServer`     | `10.3`         | `amd64`      | // EOL: 31 May 2035
-| Red Hat Enterprise Linux 8  | `RedHatEnterprise` | `8.10`         | `amd64`      | // EOL: 31 May 2029
-| Red Hat Enterprise Linux 9  | `RedHatEnterprise` | `9.9`          | `amd64`      | // EOL: 31 May 2032
-| Red Hat Enterprise Linux 10 | `RedHatEnterprise` | `10.3`         | `amd64`      | // EOL: 31 May 2035
-| Rocky Linux 8               | `Rocky`            | `8.10`         | `amd64`      | // EOL: 31 May 2029
-| Rocky Linux 9               | `Rocky`            | `9.9`          | `amd64`      | // EOL: 31 May 2032
-| Rocky Linux 10              | `Rocky`            | `10.3`         | `amd64`      | // EOL: 31 May 2035
-| SLES 15                     | `SUSE`             | `15`           | `amd64`      | // EOL: 31 Jul 2031
-| Ubuntu 22                   | `Ubuntu`           | `22.04`        | `amd64`      | // EOL:  1 Apr 2027
-| Ubuntu 24                   | `Ubuntu`           | `24.04`        | `amd64`      | // EOL: 31 May 2029
-| Ubuntu 26                   | `Ubuntu`           | `26.04`        | `amd64`      | // EOL: 30 Apr 2031
-| Windows 11                  | `windows`          | `10.0`         | `amd64`      |
-| Windows Server 2016         | `WindowsServer2016`| `10.0`         | `amd64`      | // EOL: 12 Jan 2027
-| Windows Server 2019         | `WindowsServer2019`| `10.0`         | `amd64`      | // EOL:  9 Jan 2029
-| Windows Server 2022         | `WindowsServer2022`| `10.0`         | `amd64`      | // EOL: 14 Oct 2031
-| Windows Server 2025         | `WindowsServer2025`| `10.0`         | `amd64`      | // EOL: 14 Nov 2034
+| Platform                        | OS Name            | Version        | Architecture |
+| ------------------------------- | ------------------ | -------------- | ------------ |
+| Alma Linux 8                    | `AlmaLinux`        | `8.10`         | `amd64`      | // EOL: 31 Mar 2029
+| Alma Linux 9                    | `AlmaLinux`        | `9.9`          | `amd64`      | // EOL: 31 May 2032
+| Alma Linux 10                   | `AlmaLinux`        | `10.3`         | `amd64`      | // EOL: 31 May 2035
+| Alpine 3.22                     | `Alpine`           | `3.22.8`       | `amd64`      | // EOL: 01 May 2027
+| Alpine 3.23                     | `Alpine`           | `3.23.8`       | `amd64`      | // EOL: 01 Nov 2027
+| Alpine 3.24                     | `Alpine`           | `3.24.4`       | `amd64`      | // EOL: 01 May 2028
+| Alpine 3.25                     | `Alpine`           | `3.25.0`       | `amd64`      | // EOL: 01 Nov 2029
+| Amazon Linux 2023               | `Amazon`           | `2023`         | `amd64`      | // EOL: 15 Mar 2028
+| Azure Linux 3.0                 | `AzureLinux`       | `3.0`          | `amd64`      | // EOL: 31 May 2027
+| Azure Linux 4.0                 | `AzureLinux`       | `4.0`          | `amd64`      | // EOL: 18 Nov 2030
+| Debian 12                       | `Debian`           | `12`           | `amd64`      | // EOL: 30 Jun 2028
+| Debian 13                       | `Debian`           | `13`           | `amd64`      | // EOL: 30 Jun 2030
+| Debian testing                  | `Debian`           | `testing`      | `amd64`      |
+| Debian unstable                 | `Debian`           | `unstable`     | `amd64`      |
+| Fedora 44                       | `Fedora`           | `44`           | `amd64`      | // EOL: 13 May 2027
+| Fedora 45                       | `Fedora`           | `45`           | `amd64`      | // EOL:  8 Dec 2027
+| FreeBSD 15                      | `freebsd`          | `15.1-RELEASE` | `amd64`      | // EOL: 31 Mar 2027
+| openSUSE Leap                   | `openSUSE`         | `16.1`         | `amd64`      | // EOL: 31 Oct 2027
+| Oracle Linux 8                  | `OracleServer`     | `8.10`         | `amd64`      | // EOL: 31 May 2029
+| Oracle Linux 9                  | `OracleServer`     | `9.9`          | `amd64`      | // EOL: 31 May 2032
+| Oracle Linux 10                 | `OracleServer`     | `10.3`         | `amd64`      | // EOL: 31 May 2035
+| Red Hat Enterprise Linux 8      | `RedHatEnterprise` | `8.10`         | `amd64`      | // EOL: 31 May 2029
+| Red Hat Enterprise Linux 9      | `RedHatEnterprise` | `9.9`          | `amd64`      | // EOL: 31 May 2032
+| Red Hat Enterprise Linux 10     | `RedHatEnterprise` | `10.3`         | `amd64`      | // EOL: 31 May 2035
+| Rocky Linux 8                   | `Rocky`            | `8.10`         | `amd64`      | // EOL: 31 May 2029
+| Rocky Linux 9                   | `Rocky`            | `9.9`          | `amd64`      | // EOL: 31 May 2032
+| Rocky Linux 10                  | `Rocky`            | `10.3`         | `amd64`      | // EOL: 31 May 2035
+| SUSE Linux Enterprise Server 15 | `SUSE`             | `15`           | `amd64`      | // EOL: 31 Jul 2031
+| SUSE Linux Enterprise Server 16 | `SUSE`             | `16.1`         | `amd64`      | // EOL: 30 Nov 2028
+| Ubuntu 22                       | `Ubuntu`           | `22.04`        | `amd64`      | // EOL:  1 Apr 2027
+| Ubuntu 24                       | `Ubuntu`           | `24.04`        | `amd64`      | // EOL: 31 May 2029
+| Ubuntu 26                       | `Ubuntu`           | `26.04`        | `amd64`      | // EOL: 30 Apr 2031
+| Windows 11                      | `windows`          | `10.0`         | `amd64`      |
+| Windows Server 2016             | `WindowsServer2016`| `10.0`         | `amd64`      | // EOL: 12 Jan 2027
+| Windows Server 2019             | `WindowsServer2019`| `10.0`         | `amd64`      | // EOL:  9 Jan 2029
+| Windows Server 2022             | `WindowsServer2022`| `10.0`         | `amd64`      | // EOL: 14 Oct 2031
+| Windows Server 2025             | `WindowsServer2025`| `10.0`         | `amd64`      | // EOL: 14 Nov 2034
 
 ## ARM 64 bit (aarch64)
 
-| Platform                    | OS Name            | Version        | Architecture |
-| --------------------------- | ------------------ | -------------- | ------------ |
-| Ubuntu 24                   | `Ubuntu`           | `24.04`        | `aarch64`    | // EOL: 31 May 2029
+| Platform                        | OS Name            | Version        | Architecture |
+| ------------------------------- | ------------------ | -------------- | ------------ |
+| Ubuntu 24                       | `Ubuntu`           | `24.04`        | `aarch64`    | // EOL: 31 May 2029
 
 ## ARM 32 bit (arm)
 
-| Platform                    | OS Name            | Version        | Architecture |
-| --------------------------- | ------------------ | -------------- | ------------ |
-| Raspberry Pi OS 12          | `Raspbian`         | `12`           | `arm`        | // EOL: 30 Jun 2028
+| Platform                        | OS Name            | Version        | Architecture |
+| ------------------------------- | ------------------ | -------------- | ------------ |
+| Raspberry Pi OS 12              | `Raspbian`         | `12`           | `arm`        | // EOL: 30 Jun 2028
 
 ## IBM System 390 (s390x)
 
-| Platform                    | OS Name            | Version        | Architecture |
-| --------------------------- | ------------------ | -------------- | ------------ |
-| Ubuntu 22                   | `Ubuntu`           | `22.04`        | `s390x`      | // EOL:  1 Apr 2027
+| Platform                        | OS Name            | Version        | Architecture |
+| ------------------------------- | ------------------ | -------------- | ------------ |
+| Ubuntu 26                       | `Ubuntu`           | `26.04`        | `s390x`      | // EOL: 31 May 2031
 
 On Windows computers, the plugin assigns a label based on the Windows feature update.
 Feature update labels use a two digit year and a two digit month representation.
