@@ -18,7 +18,7 @@ Labels commonly include operating system name, version, architecture, and Window
 | Alpine 3.22                     | `Alpine`           | `3.22.8`       | `amd64`      | // EOL: 01 May 2027
 | Alpine 3.23                     | `Alpine`           | `3.23.8`       | `amd64`      | // EOL: 01 Nov 2027
 | Alpine 3.24                     | `Alpine`           | `3.24.4`       | `amd64`      | // EOL: 01 May 2028
-| Alpine 3.25                     | `Alpine`           | `3.25.0`       | `amd64`      | // EOL: 01 Nov 2029
+| Alpine 3.25                     | `Alpine`           | `3.25.1`       | `amd64`      | // EOL: 01 Nov 2029
 | Amazon Linux 2023               | `Amazon`           | `2023`         | `amd64`      | // EOL: 15 Mar 2028
 | Azure Linux 3.0                 | `AzureLinux`       | `3.0`          | `amd64`      | // EOL: 31 May 2027
 | Azure Linux 4.0                 | `AzureLinux`       | `4.0`          | `amd64`      | // EOL: 18 Nov 2030
